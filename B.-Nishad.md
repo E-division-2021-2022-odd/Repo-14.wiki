@@ -18,8 +18,7 @@
 |5.|Chassis and wheel|Mechanical|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhKIAhRnIF-9qw7cOQE9FGk3IyvqQuLr4rGA&usqp=CAU)|
 |6.|Servo motor|Mechanical|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRahixqcjUwkswA5jxF13vLgeACq_xaqTtgbQ&usqp=CAU)|
 |7.|Robotic arms|mechanical|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBW7l_h-3kLo8hv8LAlSbMl-oNx3VHeBDCnQ&usqp=CAU)|
-|8.|Arduino IDE|Through programming|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo2X69eGJTU9EPaKabra0T4Dm2kwnon9S9kA&usqp=CAU)| 
-### RESULT 
+|8.|Arduino IDE|Through programming|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo2X69eGJTU9EPaKabra0T4Dm2kwnon9S9kA&usqp=CAU)|
 1. The battery activates the circuit.
 1. The sensor transmitter transmits the frequency, which reflects from the surface. Sensor receiver
 receives the reflected frequency and gives it to the microcontroller.
